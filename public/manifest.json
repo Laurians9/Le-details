@@ -1,0 +1,14 @@
+{
+  "name": "Le Details",
+  "short_name": "Le Details",
+  "description": "Le Details — profesionali auto detailingo studija Vilniuje.",
+  "icons": [
+    { "src": "https://media.base44.com/images/public/6a2e7525f0eb59e81e81c277/b243a8379_IMG_0002.jpeg", "sizes": "192x192", "type": "image/jpeg" },
+    { "src": "https://media.base44.com/images/public/6a2e7525f0eb59e81e81c277/b243a8379_IMG_0002.jpeg", "sizes": "512x512", "type": "image/jpeg" }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#000000",
+  "scope": "/"
+}
