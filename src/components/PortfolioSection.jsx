@@ -3,11 +3,11 @@ import { motion, AnimatePresence } from "framer-motion";
 import { X, ZoomIn, ChevronLeft, ChevronRight } from "lucide-react";
 
 const portfolioImages = [
-  { src: "https://media.base44.com/images/public/6a2e7525f0eb59e81e81c277/b5723d1ff_IMG_0007.png", alt: "Mercedes-Benz po detailingo LE DETAIL'S studijoje", span: "col-span-1 row-span-1" },
-  { src: "https://media.base44.com/images/public/6a2e7525f0eb59e81e81c277/8f5db836a_IMG_0008.png", alt: "Žibintų poliravimas — prieš ir po", span: "col-span-1 row-span-1" },
-  { src: "https://media.base44.com/images/public/6a2e7525f0eb59e81e81c277/4a075d44e_IMG_0014.png", alt: "Salono valymas — prieš ir po", span: "col-span-1 row-span-1" },
-  { src: "https://media.base44.com/images/public/6a2e7525f0eb59e81e81c277/6d0d6979c_generated_image.png", alt: "BMW po detailingo", span: "col-span-1 row-span-1" },
-  { src: "https://media.base44.com/images/public/6a2e7525f0eb59e81e81c277/2f490fbce_IMG_0016.jpg", alt: "BMW salono vaizdas", span: "col-span-1 row-span-1" },
+  { src: "/images/portfolio-1.png", alt: "Mercedes-Benz po detailingo LE DETAIL'S studijoje", span: "col-span-1 row-span-1" },
+  { src: "/images/portfolio-2.png", alt: "Žibintų poliravimas — prieš ir po", span: "col-span-1 row-span-1" },
+  { src: "/images/portfolio-3.png", alt: "Salono valymas — prieš ir po", span: "col-span-1 row-span-1" },
+  { src: "/images/portfolio-4.jpg", alt: "BMW po detailingo", span: "col-span-1 row-span-1" },
+  { src: "/images/portfolio-5.jpg", alt: "BMW salono vaizdas", span: "col-span-1 row-span-1" },
 ];
 
 export default function PortfolioSection() {

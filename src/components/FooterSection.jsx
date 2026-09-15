@@ -14,7 +14,7 @@ export default function FooterSection() {
       <div className="relative z-10 max-w-7xl mx-auto px-6">
         <div className="grid md:grid-cols-3 gap-12 md:gap-16">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-            <img src="https://media.base44.com/images/public/6a2e7525f0eb59e81e81c277/b243a8379_IMG_0002.jpeg" alt="LE DETAIL'S" className="h-14 w-auto mb-6" />
+            <img src="/images/logo.jpeg" alt="LE DETAIL'S" className="h-14 w-auto mb-6" />
             <p className="text-sm font-body text-muted-foreground leading-relaxed">
               Profesionali auto detailingo studija. Tobulumas kiekviename centimetre.
             </p>

@@ -2,7 +2,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import { ChevronDown } from "lucide-react";
 
-const HERO_IMG = "https://media.base44.com/images/public/6a2e7525f0eb59e81e81c277/9db708243_generated_726311eb.png";
+const HERO_IMG = "/images/hero.png";
 
 export default function HeroSection() {
   return (

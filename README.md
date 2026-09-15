@@ -70,10 +70,11 @@ src/
 
 ## Nuotraukos
 
-Šiuo metu nuotraukos ir logotipas kraunami iš Base44 CDN
-(`media.base44.com`). Rekomenduojama jas parsisiųsti ir įkelti į `public/`
-aplanką bei atnaujinti nuorodas komponentuose — taip svetainė nepriklausys
-nuo Base44 serverių.
+Visos nuotraukos ir logotipas parsisiųsti iš Base44 CDN ir laikomi lokaliai
+aplanke [`public/images/`](public/images) — svetainė **nepriklauso** nuo
+Base44 serverių. Norėdami pakeisti nuotrauką, tiesiog pakeiskite atitinkamą
+failą tame aplanke (išlaikydami tą patį pavadinimą) arba atnaujinkite kelią
+komponente.
 
 ## Diegimas (deploy)
 

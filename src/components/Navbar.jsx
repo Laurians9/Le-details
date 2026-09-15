@@ -32,7 +32,7 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
           <a href="#" className="flex items-center gap-3">
             <img
-              src="https://media.base44.com/images/public/6a2e7525f0eb59e81e81c277/b243a8379_IMG_0002.jpeg"
+              src="/images/logo.jpeg"
               alt="LE DETAIL'S"
               className="h-16 w-auto"
             />
