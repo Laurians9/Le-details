@@ -1,6 +1,6 @@
 // Svetainės konfigūracija.
 // El. pašto adresas, į kurį siunčiamos rezervacijų užklausos.
-export const BOOKING_EMAIL = "auto.ledetails@gmail.com";
+export const BOOKING_EMAIL = "sablauskas.laurynas@gmail.com";
 
 // (Neprivaloma) Web3Forms — nemokamas formų siuntimo servisas be backend'o.
 // 1. Susikurkite nemokamą access key: https://web3forms.com
