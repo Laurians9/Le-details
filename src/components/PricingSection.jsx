@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { Sparkles, Droplets, Zap, Car, Shield, Sun, Wind, Cloud } from "lucide-react";
 
 const services = [
-  { icon: Sparkles, name: "Cheminis Salono Valymas", price: "nuo 100€", description: "Profesionalus cheminis salono valymas, pašalinant giliai įsisenėjusias dėmes ir kvapus." },
+  { icon: Sparkles, name: "Cheminis Salono Valymas", price: "nuo 130€", description: "Profesionalus cheminis salono valymas, pašalinant giliai įsisenėjusias dėmes ir kvapus." },
   { icon: Cloud, name: "Ozonavimas", price: "nuo 30€", description: "Salono ozonavimas ozono generatoriumi — pašalina kvapus, bakterijas, pelėsį ir alergenus." },
   { icon: Sun, name: "Žibintų Poliravimas", price: "nuo 20€", description: "Subraišytų žibintų poliravimas ir optinio skaidrumo atkūrimas." },
   { icon: Wind, name: "Stiklų Nano Danga", price: "nuo 15€", description: "Nano-danga stiklams, sukurianti hidrofobinį efektą — vanduo ir purvas nubėga akimirksniu." },
