@@ -41,8 +41,8 @@ export default function FooterSection() {
             <div className="flex items-start gap-3">
               <Clock size={16} className="text-primary mt-0.5 flex-shrink-0" />
               <div className="text-sm font-body text-muted-foreground space-y-1">
-                <p>Pirmad. – Penktad.: 09:00 – 18:00</p>
-                <p>Šeštadienis: 11:00 – 17:00</p>
+                <p>Pirmad. – Penktad.: 09:00 – 21:00</p>
+                <p>Šeštadienis: 11:00 – 21:00</p>
                 <p>Sekmadienis: Nedirbame</p>
               </div>
             </div>
