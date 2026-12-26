@@ -1,6 +1,6 @@
 # Le Details — Auto Detailing Vilniuje
 
-Profesionalios auto detailingo studijos „LE DETAIL'S" internetinė svetainė.
+Profesionalios auto detailingo studijos „LE DETAILS" internetinė svetainė.
 Perkelta iš [Base44](https://base44.com) į savarankišką (standalone) projektą —
 veikia be Base44 platformos.
 

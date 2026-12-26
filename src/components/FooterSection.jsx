@@ -7,14 +7,14 @@ export default function FooterSection() {
     <footer id="kontaktai" className="relative py-24 md:py-32 overflow-hidden bg-black">
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none select-none overflow-hidden">
         <span className="font-display font-extrabold text-[15vw] md:text-[12vw] uppercase tracking-tighter text-foreground/[0.03] whitespace-nowrap">
-          LE DETAIL'S
+          LE DETAILS
         </span>
       </div>
 
       <div className="relative z-10 max-w-7xl mx-auto px-6">
         <div className="grid md:grid-cols-3 gap-12 md:gap-16">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
-            <img src="/images/logo.jpeg" alt="LE DETAIL'S" className="h-14 w-auto mb-6" />
+            <img src="/images/logo.jpeg" alt="LE DETAILS" className="h-14 w-auto mb-6" />
             <p className="text-sm font-body text-muted-foreground leading-relaxed">
               Profesionali auto detailingo studija. Tobulumas kiekviename centimetre.
             </p>
@@ -51,7 +51,7 @@ export default function FooterSection() {
 
         <div className="micro-line w-full mt-16 mb-8" />
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-xs font-body text-muted-foreground/60">© 2024 LE DETAIL'S. Visos teisės saugomos.</p>
+          <p className="text-xs font-body text-muted-foreground/60">© 2024 LE DETAILS. Visos teisės saugomos.</p>
           <div className="flex items-center gap-6">
             <a href="#" className="text-xs font-body text-muted-foreground/60 hover:text-primary transition-colors">Privatumo politika</a>
             <a href="#" className="text-xs font-body text-muted-foreground/60 hover:text-primary transition-colors">Sąlygos</a>

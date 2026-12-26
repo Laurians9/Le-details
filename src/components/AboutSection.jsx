@@ -29,7 +29,7 @@ export default function AboutSection() {
             </h2>
             <div className="space-y-5 text-base font-body font-light text-muted-foreground leading-relaxed">
               <p>
-                LE DETAIL'S — tai profesionali auto detailingo studija, kurioje kiekvienas automobilis traktuojamas kaip meno kūrinys. Mūsų misija — atskleisti ir išsaugoti jūsų automobilio grožį naudojant pačias naujausias technologijas ir aukščiausios kokybės produktus.
+                LE DETAILS — tai profesionali auto detailingo studija, kurioje kiekvienas automobilis traktuojamas kaip meno kūrinys. Mūsų misija — atskleisti ir išsaugoti jūsų automobilio grožį naudojant pačias naujausias technologijas ir aukščiausios kokybės produktus.
               </p>
               <p>
                 Nuo keramikos dangų iki giluminio valymo — kiekvienas procesas atliekamas kruopščiai, nesiskubant, siekiant tobulo rezultato. Mes ne tik valome automobilius — mes restauruojame jų sielą.

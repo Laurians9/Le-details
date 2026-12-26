@@ -33,7 +33,7 @@ export default function Navbar() {
           <a href="#" className="flex items-center gap-3">
             <img
               src="/images/logo-header.png"
-              alt="LE DETAIL'S"
+              alt="LE DETAILS"
               className="h-14 md:h-12 lg:h-16 w-auto"
             />
           </a>
