@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { Award, Droplets, Gem, Clock } from "lucide-react";
 
 const stats = [
-  { icon: Award, value: "200+", label: "Atliktų darbų" },
+  { icon: Award, value: "400+", label: "Atliktų darbų" },
   { icon: Droplets, value: "100%", label: "Kokybiškos medžiagos" },
   { icon: Gem, value: "Premium", label: "Aptarnavimas", small: true },
   { icon: Clock, value: "2024", label: "Metai nuo įkūrimo" },
