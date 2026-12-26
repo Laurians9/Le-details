@@ -17,7 +17,7 @@ export default function HeroSection() {
         <div className="absolute inset-0 bg-gradient-to-r from-background/60 via-transparent to-background/40" />
       </div>
 
-      <div className="relative z-10 h-full flex flex-col items-center justify-center px-6 text-center pt-24 sm:pt-20" style={{ transform: 'translateY(-3vh)' }}>
+      <div className="relative z-10 h-full flex flex-col items-center justify-center px-6 text-center pt-36 lg:pt-40" style={{ transform: 'translateY(-3vh)' }}>
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
@@ -33,11 +33,11 @@ export default function HeroSection() {
           initial={{ opacity: 0, y: 60 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1.2, delay: 0.5, ease: [0.16, 1, 0.3, 1] }}
-          className="font-display font-extrabold text-[2rem] sm:text-5xl md:text-7xl lg:text-8xl xl:text-9xl tracking-tight leading-none uppercase"
+          className="font-display font-extrabold text-[7.3vw] md:text-[min(6.2vw,8rem)] tracking-tight leading-none uppercase"
         >
           <span className="text-foreground">Tobulumas</span>
           <br />
-          <span className="text-gradient-violet">be kompromisų</span>
+          <span className="text-gradient-violet md:whitespace-nowrap">be kompromisų</span>
         </motion.h1>
 
         <motion.p
