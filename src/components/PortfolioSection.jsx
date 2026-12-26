@@ -6,7 +6,7 @@ const portfolioImages = [
   { src: "/images/portfolio-1.png", alt: "Mercedes-Benz po detailingo LE DETAILS studijoje", span: "col-span-1 row-span-1" },
   { src: "/images/portfolio-2.png", alt: "Žibintų poliravimas — prieš ir po", span: "col-span-1 row-span-1" },
   { src: "/images/portfolio-3.png", alt: "Salono valymas — prieš ir po", span: "col-span-1 row-span-1" },
-  { src: "/images/portfolio-4.jpg", alt: "BMW po detailingo", span: "col-span-1 row-span-1" },
+  { src: "/images/portfolio-4.jpg", alt: "BMW po detailingo", span: "col-span-1 row-span-1", position: "object-[50%_78%]" },
   { src: "/images/portfolio-5.jpg", alt: "BMW salono vaizdas", span: "col-span-1 row-span-1" },
   { src: "/images/portfolio-6.jpg", alt: "Dodge Charger priekis ir žibintai LE DETAILS studijoje", span: "col-span-1 row-span-1" },
   { src: "/images/portfolio-7.jpg", alt: "BMW priekis ir žibintai LE DETAILS studijoje", span: "col-span-1 row-span-1" },
@@ -71,7 +71,7 @@ export default function PortfolioSection() {
               <img
                 src={img.src}
                 alt={img.alt}
-                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                className={`w-full h-full object-cover ${img.position ?? ""} transition-transform duration-700 group-hover:scale-105`}
               />
               <div className="absolute inset-0 bg-background/0 group-hover:bg-background/30 transition-colors duration-300 flex items-center justify-center">
                 <ZoomIn className="text-foreground opacity-0 group-hover:opacity-100 transition-opacity duration-300" size={28} />
