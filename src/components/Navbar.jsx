@@ -32,18 +32,18 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
           <a href="#" className="flex items-center gap-3">
             <img
-              src="/images/logo.jpeg"
+              src="/images/logo-header.png"
               alt="LE DETAIL'S"
-              className="h-16 w-auto"
+              className="h-14 md:h-12 lg:h-16 w-auto"
             />
           </a>
 
-          <div className="hidden md:flex items-center gap-10">
+          <div className="hidden md:flex items-center gap-5 lg:gap-10">
             {navLinks.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="text-sm font-body tracking-widest uppercase text-muted-foreground hover:text-primary transition-colors duration-300"
+                className="text-xs lg:text-sm font-body tracking-wider lg:tracking-widest whitespace-nowrap uppercase text-muted-foreground hover:text-primary transition-colors duration-300"
               >
                 {link.label}
               </a>
