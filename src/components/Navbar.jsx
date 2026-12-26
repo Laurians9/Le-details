@@ -34,7 +34,7 @@ export default function Navbar() {
             <img
               src="/images/logo-header.png"
               alt="LE DETAILS"
-              className="h-14 md:h-12 lg:h-16 w-auto"
+              className="h-11 md:h-12 lg:h-16 w-auto"
             />
           </a>
 
