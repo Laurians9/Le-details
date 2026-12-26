@@ -8,6 +8,8 @@ const portfolioImages = [
   { src: "/images/portfolio-3.png", alt: "Salono valymas — prieš ir po", span: "col-span-1 row-span-1" },
   { src: "/images/portfolio-4.jpg", alt: "BMW po detailingo", span: "col-span-1 row-span-1" },
   { src: "/images/portfolio-5.jpg", alt: "BMW salono vaizdas", span: "col-span-1 row-span-1" },
+  { src: "/images/portfolio-6.jpg", alt: "Dodge Charger priekis ir žibintai LE DETAIL'S studijoje", span: "col-span-1 row-span-1" },
+  { src: "/images/portfolio-7.jpg", alt: "BMW priekis ir žibintai LE DETAIL'S studijoje", span: "col-span-1 row-span-1" },
 ];
 
 export default function PortfolioSection() {
