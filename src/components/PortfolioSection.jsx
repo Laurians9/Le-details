@@ -11,6 +11,7 @@ const portfolioImages = [
   { src: "/images/portfolio-6.jpg", alt: "Dodge Charger priekis ir žibintai LE DETAIL'S studijoje", span: "col-span-1 row-span-1" },
   { src: "/images/portfolio-7.jpg", alt: "BMW priekis ir žibintai LE DETAIL'S studijoje", span: "col-span-1 row-span-1" },
   { src: "/images/portfolio-8.jpg", alt: "", span: "col-span-1 row-span-1" },
+  { src: "/images/portfolio-9.jpg", alt: "Volvo priekis ir žibintai LE DETAIL'S studijoje", span: "col-span-1 row-span-1" },
 ];
 
 export default function PortfolioSection() {
